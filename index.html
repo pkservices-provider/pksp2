@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PK Services Provider</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       HEADER
+  ═══════════════════════════════════════════ -->
+  <div id="header-placeholder"></div>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SLIDER
+  ═══════════════════════════════════════════ -->
+  <section class="hero-slider" id="heroSlider">
+
+    <!-- SLIDE 1 -->
+    <div class="slide" data-index="0">
+      <div class="slide-bg" style="background-image: url('images/slide1BackgroundImage.webp')"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-content">
+        <p class="slide-tagline">Welcome to PK Services</p>
+        <h1 class="slide-title">Premium Security Services <br>Trusted by Millions</h1>
+        <p class="slide-desc">Chosen by Delhi’s leading businesses for,<br>exceptional security, housekeeping, and manpower solutions</p>
+        <a href="#services-showcase" class="slide-btn">Learn More <span>›</span></a>
+      </div>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="slide" data-index="1">
+      <div class="slide-bg" style="background-image: url('images/slide2BackgroundImage.webp')"></div>
+      <div class="slide-overlay"></div>
+      <div class="slide-content center-content">
+        <p class="slide-tagline">Our Mission</p>
+        <h1 class="slide-title">Delhi's Trusted Security Services Company</h1>
+        <p class="slide-desc">Delivering unmatched safety solutions with trained professionals<br>and reliable on-ground support for your complete peace of mind</p>
+        <a href="#contact" class="slide-btn">Request a Free Quote <span>›</span></a>
+      </div>
+    </div>
+
+    <!-- PREV / NEXT ARROWS -->
+    <button class="slider-arrow prev" id="prevBtn" aria-label="Previous slide">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <polyline points="15 18 9 12 15 6"/>
+      </svg>
+    </button>
+    <button class="slider-arrow next" id="nextBtn" aria-label="Next slide">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <polyline points="9 18 15 12 9 6"/>
+      </svg>
+    </button>
+
+    <!-- SLIDE INDICATORS (numbered) -->
+    <div class="slide-indicators">
+      <button class="indicator active" data-slide="0">SLIDE 1</button>
+      <button class="indicator" data-slide="1">SLIDE 2</button>
+    </div>
+
+    <!-- PROGRESS BAR -->
+    <div class="progress-bar-wrap">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+  </section>
+
+
+  <section class="teaser-section">
+    <div class="teaser-container">
+      
+      <div class="teaser-card">
+        <img src="images/img1.webp" alt="Security Feature 1">
+      </div>
+      
+      <div class="teaser-card">
+        <img src="images/img2.webp" alt="Security Feature 2">
+      </div>
+      
+      <div class="teaser-card">
+        <img src="images/img3.webp" alt="Security Feature 3">
+      </div>
+
+    </div>
+  </section>
+
+  <section id="process" class="process-section">
+    <div class="process-header">
+      <div class="section-tag">HOW IT WORKS</div>
+      <h2 class="section-title">OUR SIMPLE PROCESS</h2>
+      <p class="section-desc">From enquiry to deployment — fast, professional, and seamless.</p>
+    </div>
+    
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="process-num">01</div>
+        <h4>Initial Enquiry</h4>
+        <p>Reach out via call, WhatsApp, or our contact form with your security or facility requirements.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">02</div>
+        <h4>Site Assessment</h4>
+        <p>Our experts visit your premises to understand scope, risks, and specific needs firsthand.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">03</div>
+        <h4>Custom Proposal</h4>
+        <p>We prepare a detailed, transparent proposal with staffing plan and pricing tailored to you.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">04</div>
+        <h4>Deployment & Support</h4>
+        <p>Trained personnel are deployed on your timeline, backed by 24/7 operational support.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about-section">
+    <div class="about-grid">
+
+      <div class="about-visual reveal">
+        <div class="about-card-main">
+          
+          <div class="about-shield-big">
+            <img src="images/logo.png" alt="PKSP Logo" class="about-shield-logo">
+          </div>
+          
+        </div>
+        <div class="about-pill pill-1">
+          <div class="about-pill-icon">🛡️</div>
+          24/7 Active Monitoring
+        </div>
+        <div class="about-pill pill-2">
+          <div class="about-pill-icon">✅</div>
+          Verified Personnel
+        </div>
+        <div class="about-pill pill-3">
+          <div class="about-pill-icon">⚡</div>
+          Fast Deployment
+        </div>
+      </div>
+
+      <div class="about-content">
+        <h2 class="section-title dark-mode-title reveal">Delhi's Trusted Security Services Company</h2>
+        <p class="section-desc dark-mode-desc reveal">As a leading and professional security agency, PKSP is committed to providing reliable protection across Delhi, Noida, Ghaziabad, and surrounding areas. Our team is rigorously vetted and expertly trained to deliver 24/7 security solutions and verified manpower, ensuring absolute peace of mind for your property and assets.</p>
+
+        <div class="about-stats-grid">
+          <div class="about-stat-card reveal">
+            <div class="stat-title"><span class="counter" data-target="50">0</span>+ Clients</div>
+            <div class="stat-desc">Trusted by leading organizations</div>
+          </div>
+          <div class="about-stat-card reveal">
+            <div class="stat-title">Unwavering Excellence</div>
+            <div class="stat-desc">Our commitment to the highest industry benchmarks</div>
+          </div>
+          <div class="about-stat-card reveal full-width">
+            <div class="stat-title"><span class="counter" data-target="24">0</span>/7 Support</div>
+            <div class="stat-desc">Round-the-clock service availability</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="services-showcase" class="services-showcase">
+    <div class="sticky-wrapper">
+      
+      <div class="sec-bg-grid"></div>
+      <div class="floating-sec-icons">
+        <div class="f-icon f-icon-1">🛡️</div>
+        <div class="f-icon f-icon-2">🔒</div>
+        <div class="f-icon f-icon-3">📹</div>
+        <div class="f-icon f-icon-4">✅</div>
+        <div class="f-icon f-icon-5">🛡️</div>
+        <div class="f-icon f-icon-6">🔒</div>
+      </div>
+      
+      <div class="services-header-sticky">
+        <div class="section-tag" style="color: var(--accent);">What We Offer</div>
+        <h2 class="section-title light-title">Our Services</h2>
+      </div>
+
+    <div class="service-cards-container">
+        
+        <div class="s-card active" data-index="0" style="background-image: linear-gradient(to top, rgba(0, 0, 0, 0.80) 0%, rgba(0, 0, 0, 0.75) 100%), url('images/service1.webp');">
+          <div class="s-icon">🛡️</div>
+          <h3>Security Services</h3>
+          <a href="security-services.html" class="s-btn">Learn More <span>→</span></a>
+        </div>
+        
+        <div class="s-card next" data-index="1" style="background-image: linear-gradient(to top, rgba(0, 0, 0, 0.80) 0%, rgba(0, 0, 0, 0.75) 100%), url('images/service2.webp');">
+          <div class="s-icon">💼</div>
+          <h3>Office Boy Services</h3>
+          <a href="office-boy-services.html" class="s-btn">Learn More <span>→</span></a>
+        </div>
+        
+        <div class="s-card next" data-index="2" style="background-image: linear-gradient(to top, rgba(0, 0, 0, 0.80) 0%, rgba(0, 0, 0, 0.75) 100%), url('images/service3.webp');">
+          <div class="s-icon">☕</div>
+          <h3>Pantry Boy Services</h3>
+          <a href="pantry-boy-services.html" class="s-btn">Learn More <span>→</span></a>
+        </div>
+        
+        <div class="s-card next" data-index="3" style="background-image: linear-gradient(to top, rgba(0, 0, 0, 0.80) 0%, rgba(0, 0, 0, 0.75) 100%), url('images/service4.webp');">
+          <div class="s-icon">🧹</div>
+          <h3>Housekeeping Services</h3>
+          <a href="housekeeping-services.html" class="s-btn">Learn More <span>→</span></a>
+        </div>
+        
+        <div class="s-card next" data-index="4" style="background-image: linear-gradient(to top, rgba(0, 0, 0, 0.80) 0%, rgba(0, 0, 0, 0.75) 100%), url('images/service5.webp');">
+          <div class="s-icon">📋</div>
+          <h3>Security Consultancy</h3>
+          <a href="security-consultancy.html" class="s-btn">Learn More <span>→</span></a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section id="team-structure" class="team-section">
+    <div class="team-container">
+      
+      <div class="team-header reveal">
+        <div class="section-tag" style="color: var(--accent);">Our Core</div>
+        <h2 class="section-title dark-mode-title" style="text-align: center; color: var(--white);">Our Team Structure</h2>
+        <p class="section-desc dark-mode-desc" style="text-align: center; max-width: 600px; margin: 16px auto 0;">A highly organized hierarchy ensuring accountability, rapid response, and unwavering service quality.</p>
+      </div>
+
+      <div class="org-chart-wrapper reveal">
+        
+        <div class="org-column">
+          <h3 class="org-title">Security Guard Services</h3>
+          <div class="org-tree">
+            <div class="org-node leader">CEO / Managing Director</div>
+            <div class="org-line"></div>
+            <div class="org-node">Operations & Training Managers<br>for Security Services</div>
+            <div class="org-line"></div>
+            <div class="org-node">Site Security Managers<br>& Supervisors</div>
+            <div class="org-line"></div>
+            <div class="org-node highlight">Professional Security Officers<br>& Specialized Personnel</div>
+          </div>
+        </div>
+
+        <div class="org-column">
+          <h3 class="org-title">Housekeeping Services</h3>
+          <div class="org-tree">
+            <div class="org-node leader">CEO / Managing Director</div>
+            <div class="org-line"></div>
+            <div class="org-node">Operations & Quality Managers<br>for Housekeeping Services</div>
+            <div class="org-line"></div>
+            <div class="org-node">Site Housekeeping Managers<br>& Supervisors</div>
+            <div class="org-line"></div>
+            <div class="org-node highlight">Professional Housekeeping Staff<br>& Specialized Cleaning Personnel</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="training-qa" class="training-section">
+    <div class="training-container">
+      
+      <div class="training-header reveal">
+        <div class="section-tag" style="color: var(--accent);">Our Standards</div>
+        <h2 class="section-title" style="text-align: center; color: var(--dark);">Training & Quality Assurance</h2>
+      </div>
+
+      <div class="training-grid reveal">
+        
+        <div class="t-card">
+          <div class="t-num">01</div>
+          <div class="t-content">
+            <h4>Recruitment</h4>
+            <p>Rigorous selection process including background checks and verification to hire only the most suitable candidates.</p>
+          </div>
+        </div>
+
+        <div class="t-card">
+          <div class="t-num">02</div>
+          <div class="t-content">
+            <h4>Basic Training Program</h4>
+            <p>Initial training covering fundamental skills, safety protocols, and professional conduct relevant to specific roles.</p>
+          </div>
+        </div>
+
+        <div class="t-card">
+          <div class="t-num">03</div>
+          <div class="t-content">
+            <h4>In-House Training</h4>
+            <p>Regular internal training sessions focusing on company standards, client-specific requirements, and service excellence.</p>
+          </div>
+        </div>
+
+        <div class="t-card">
+          <div class="t-num">04</div>
+          <div class="t-content">
+            <h4>Advanced Modules</h4>
+            <p>Specialized training for specific tasks, technology use (e.g., security systems), and handling challenging situations.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="why-pksp" class="why-section">
+    <div class="why-container">
+      <div class="why-grid">
+
+        <div class="why-left reveal">
+          <div class="section-tag" style="color: var(--accent);">Our Core Strengths</div>
+          <h2 class="why-title">Why PKSP<br>Stands Out</h2>
+          <p class="why-desc">We don't just provide guards and cleaners — we deliver peace of mind through uncompromising quality, rigorous training, and genuine accountability.</p>
+
+          <div class="why-visual">
+            <div class="why-ring ring-1"></div>
+            <div class="why-ring ring-2"></div>
+            <div class="why-ring ring-3"></div>
+            
+            <div class="why-center-shield">
+              <img src="images/logo.png" alt="PKSP Logo" class="why-center-logo">
+            </div>
+          </div>
+        </div>
+
+        <div class="why-right">
+          
+          <div class="why-list-card reveal" style="transition-delay: 0.1s;">
+            <div class="why-card-header">
+              <div class="why-card-icon">⭐</div>
+              <h3>The PKSP Advantage</h3>
+            </div>
+            <ul class="why-bullet-list">
+              <li><span class="check-icon">✓</span> Uncompromising commitment to quality</li>
+              <li><span class="check-icon">✓</span> Vetted and highly trained staff</li>
+              <li><span class="check-icon">✓</span> Personalized service plans</li>
+              <li><span class="check-icon">✓</span> 24/7 client support</li>
+            </ul>
+          </div>
+
+          <div class="why-list-card reveal" style="transition-delay: 0.3s;">
+            <div class="why-card-header">
+              <div class="why-card-icon">🤝</div>
+              <h3>Why Choose PKSP</h3>
+            </div>
+            <ul class="why-bullet-list">
+              <li><span class="check-icon">✓</span> Comprehensive facility solutions</li>
+              <li><span class="check-icon">✓</span> Experienced leadership team</li>
+              <li><span class="check-icon">✓</span> Focus on client satisfaction</li>
+              <li><span class="check-icon">✓</span> Proven track record in Delhi</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="clients-section" class="clients-section">
+    <div class="clients-container">
+      
+      <div class="clients-header reveal">
+        <div class="section-tag" style="color: var(--accent);">Our Portfolio</div>
+        <h2 class="section-title light-title" style="text-align: center;">Our Valued Clients</h2>
+        <p class="section-desc" style="margin: 0 auto; text-align: center;">Proud to serve leading organizations across Delhi NCR.</p>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-box reveal" style="transition-delay: 0.1s;">
+          <div class="num"><span class="counter" data-target="50">0</span>+</div>
+          <div class="lbl">Total Clients</div>
+        </div>
+        <div class="stat-box reveal" style="transition-delay: 0.2s;">
+          <div class="num"><span class="counter" data-target="10">0</span>+</div>
+          <div class="lbl">Years of Service</div>
+        </div>
+        <div class="stat-box reveal" style="transition-delay: 0.3s;">
+          <div class="num"><span class="counter" data-target="15">0</span>+</div>
+          <div class="lbl">Service Areas</div>
+        </div>
+        <div class="stat-box reveal" style="transition-delay: 0.4s;">
+          <div class="num"><span class="counter" data-target="95">0</span>%</div>
+          <div class="lbl">Client Retention</div>
+        </div>
+      </div>
+
+      <div class="testi-header reveal">
+        <h2 class="section-title light-title" style="text-align: center; font-size: clamp(32px, 4vw, 42px); margin-top: 0px;">What Our Clients Say</h2>
+      </div>
+
+      <div class="testi-grid">
+        <div class="testi-card reveal" style="transition-delay: 0.1s;">
+          <div class="quote-mark">“</div>
+          <p class="testi-text">"PKSP's security services have been exceptional. Their team is professional and responsive, ensuring our premises are always secure."</p>
+          <div class="testi-author">- Graphica Digital, Corporate Office</div>
+        </div>
+        <div class="testi-card reveal" style="transition-delay: 0.3s;">
+          <div class="quote-mark">“</div>
+          <p class="testi-text">"The housekeeping services provided by PKSP are top-notch. Our office has never been cleaner, and their staff is courteous."</p>
+          <div class="testi-author">- Varshyal Technologies, IT Firm</div>
+        </div>
+        <div class="testi-card reveal" style="transition-delay: 0.5s;">
+          <div class="quote-mark">“</div>
+          <p class="testi-text">"PKSP's manpower supply has been a game-changer for our operations. Reliable and efficient service every time."</p>
+          <div class="testi-author">- Classic Polymers, Manufacturing</div>
+        </div>
+      </div>
+
+      <div class="clients-cta reveal" style="transition-delay: 0.2s;">
+        <p>See who trusts PKSP for their security and facility management needs.</p>
+        <a href="clients.html" class="primary-solid-btn">View Our Clients</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact" class="smart-contact-section">
+    <div class="contact-container">
+      
+      <div class="contact-header reveal">
+        <div class="section-tag" style="color: var(--accent);">Get In Touch</div>
+        <h2 class="section-title dark-title" style="text-align: center; color: var(--white);">Talk to Our Experts</h2>
+        <p class="section-desc" style="margin: 16px auto 0; text-align: center; color: rgba(255,255,255,0.65);">Ready to secure your premises? We'll get back to you within hours.</p>
+      </div>
+
+      <div class="smart-contact-grid">
+        
+        <div class="sc-info-panel reveal">
+          <h3>Contact Information</h3>
+          <p>Reach out to discuss your security and facility management needs. We're available 24/7.</p>
+          
+          <div class="sc-info-items">
+            <div class="sc-item">
+              <div class="sc-icon">📍</div>
+              <div class="sc-text">
+                <strong>Address</strong>
+                <span>230/22 D f 02 street no 7,<br>Mandawali east, Delhi-110092</span>
+              </div>
+            </div>
+            <div class="sc-item">
+              <div class="sc-icon">📞</div>
+              <div class="sc-text">
+                <strong>Phone</strong>
+                <span><a href="tel:9717243701">9717243701</a></span>
+              </div>
+            </div>
+            <div class="sc-item">
+              <div class="sc-icon">✉️</div>
+              <div class="sc-text">
+                <strong>Email</strong>
+                <span><a href="mailto:pkservicesprovider1@gmail.com">pkservicesprovider1@gmail.com</a></span>
+              </div>
+            </div>
+            <div class="sc-item">
+              <div class="sc-icon">🗺️</div>
+              <div class="sc-text">
+                <strong>Service Coverage</strong>
+                <span>Delhi, Noida, Ghaziabad, Gurgaon, Faridabad</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/919717243701" target="_blank" class="sc-wa-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp Us
+          </a>
+        </div>
+
+        <div class="sc-form-panel reveal" style="transition-delay: 0.2s;">
+          <h3>Send Us a Message</h3>
+          
+          <form id="smartEnquiryForm" onsubmit="handleSmartSubmit(event)">
+            <div class="sc-form-row">
+              <div class="sc-input-group">
+                <label>Name <span class="req">*</span></label>
+                <input type="text" id="clientName" placeholder="Your full name" required>
+              </div>
+              <div class="sc-input-group">
+                <label>Email <span class="req">*</span></label>
+                <input type="email" id="clientEmail" placeholder="your@email.com" required>
+              </div>
+            </div>
+            
+            <div class="sc-form-row">
+              <div class="sc-input-group">
+                <label>Phone Number <span class="req">*</span></label>
+                <input type="tel" id="clientPhone" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required>
+                <small class="error-msg" id="phoneError">Please enter exactly 10 digits.</small>
+              </div>
+              
+              <div class="sc-input-group">
+                <label>Number of Services Required <span class="req">*</span></label>
+                <select id="numServices" required onchange="generateServiceBlocks()">
+                  <option value="">Select number (1-5)</option>
+                  <option value="1">1 Service</option>
+                  <option value="2">2 Services</option>
+                  <option value="3">3 Services</option>
+                  <option value="4">4 Services</option>
+                  <option value="5">5 Services</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="dynamicServicesContainer"></div>
+
+            <div class="sc-input-group" style="margin-top: 15px;">
+              <label>Additional Requirements (Optional)</label>
+              <textarea id="clientMessage" placeholder="If you want to add something else, type here..."></textarea>
+            </div>
+
+            <button type="submit" id="submitBtn" class="sc-submit-btn">Send Enquiry →</button>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights-section" class="insights-section">
+    <div class="insights-container">
+      
+      <div class="insights-header reveal">
+        <div class="section-tag" style="color: var(--accent);">OUR INSIGHTS</div>
+        <h2 class="section-title light-title" style="text-align: center;">LATEST ARTICLES</h2>
+      </div>
+
+      <div class="insights-grid" id="latest-articles-grid">
+      </div>
+
+        <div class="view-all-container reveal" style="text-align: center; margin-top: 50px; width: 100%;">
+            <a href="blog.html" class="ghost-dark-btn" style="border-radius: 4px; padding: 12px 40px; font-size: 14px; display: inline-block;">
+                  VIEW ALL ARTICLES <span>→</span>
+        </a>
+      </div>
+        
+        <!-- <div class="insight-card reveal" style="transition-delay: 0.1s;">
+          <div class="ic-image">
+            <div class="ic-tag">Security</div>
+            <img src="images/service1.webp" alt="Security Offices" onerror="this.style.display='none'"> 
+          </div>
+          <div class="ic-content">
+            <div class="ic-date">August 15, 2025</div>
+            <h3>The Importance of Professional Security for Corporate Offices</h3>
+            <p>Discover why hiring trained security personnel is crucial for safeguarding your business assets and ensuring...</p>
+            <a href="#" class="ic-link">Read More →</a>
+          </div>
+        </div>
+
+        <div class="insight-card reveal" style="transition-delay: 0.2s;">
+          <div class="ic-image">
+            <div class="ic-tag">Housekeeping</div>
+            <img src="images/blog2image.webp" alt="Housekeeping Services" onerror="this.style.display='none'">
+          </div>
+          <div class="ic-content">
+            <div class="ic-date">April 2, 2026</div>
+            <h3>Professional Office Housekeeping Services in Delhi NCR: The Complete 2026 Guide</h3>
+            <p>A clean office is not just about aesthetics — it affects employee productivity, client impressions, and health outcomes. Here is everything you need to know before hiring a housekeeping agency in Delhi.</p>
+            <a href="blog2.html" class="ic-link">Read More →</a>
+          </div>
+        </div>
+
+        <div class="insight-card reveal" style="transition-delay: 0.3s;">
+          <div class="ic-image">
+            <div class="ic-tag">Guide</div>
+            <img src="images/insight3.webp" alt="Facility Management" onerror="this.style.display='none'">
+          </div>
+          <div class="ic-content">
+            <div class="ic-date">July 10, 2025</div>
+            <h3>How to Choose the Right Facility Management Company</h3>
+            <p>A comprehensive guide on evaluating and selecting the best facility management partner for your unique...</p>
+            <a href="#" class="ic-link">Read More →</a>
+          </div>
+        </div> -->
+
+    </div>
+  </section>
+
+  <section id="cta-banner" class="cta-banner reveal">
+    <div class="cta-container">
+      <h2>Ready to Enhance Your Security?</h2>
+      <p>Contact us today for a personalized quote and free site assessment.</p>
+      <div class="cta-btns">
+        <a href="#contact" class="primary-solid-btn">Get a Free Quote</a>
+        <a href="tel:9717243701" class="ghost-dark-btn">📞 Call: 9717243701</a>
+      </div>
+    </div>
+  </section>
+
+  <a href="#contact" class="floating-contact-btn">
+    <span class="pulse-dot"></span>
+    Contact Us
+  </a>
+
+  <div id="footer-placeholder"></div>
+  <script src="script.js"></script>
+</body>
+</html>
